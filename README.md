@@ -31,3 +31,8 @@ highs, signature = scan_journal_highwater(".planfile/events/operations.jsonl")
 is_valid, error, count = verify_journal_integrity("project/journal.jsonl")
 assert is_valid is True
 ```
+
+## Documentation
+
+- [Documentation Index](docs/README.md)
+- [Error Catalog](errors/README.md)
